@@ -2,3 +2,6 @@ Hibernate "HHH000436 : Entity manager factory name (xyz) is already registered" 
 
 Solution:
 Load context file only once or do not repeat the code to create entity manager.
+
+
+https://access.redhat.com/solutions/1238693
